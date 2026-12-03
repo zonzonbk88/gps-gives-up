@@ -6,7 +6,7 @@ it gives up on you, to /output/entry.txt.
 
 import os
 
-LINE = "In 200 feet, turn left. Then turn right. Then turn around. Then \u2014 you know what, no."
+LINE = "I followed you for 47 minutes. Turns out you were following me."
 
 
 def main() -> None:
